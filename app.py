@@ -1,4 +1,4 @@
 import numpy as np
-def func(x=0.01):
+def func(x=0.5):
     print(x)
 print("its working")
